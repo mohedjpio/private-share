@@ -1,0 +1,20 @@
+{
+  "name": "smartshare",
+  "version": "1.0.0",
+  "description": "Cross-platform P2P data sharing system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "qrcode": "^1.5.4",
+    "uuid": "^13.0.0",
+    "ws": "^8.20.0"
+  }
+}
